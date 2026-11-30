@@ -1,3 +1,5 @@
+**Moved: this autopilot now lives in https://github.com/patrck269/Autopilot-Fleet (Autopilot 4.0). This repository is archived.**
+
 # Autopilot 3.0
 
 A ComputerCraft autopilot for a Valkyrien Skies bomber that flies on ten Create Crafts & Additions electric motors driving Clockwork propellers. It flies with the Autopilot 2.0 controller. It climbs to a typed block height and holds it, learning hover power on its own at any height. Four lift corners keep the hull level. It flies a bearing at a set speed up to 35 m/s, with the target speed reached through a ramp that arrives within 15 s, and slows down with reverse thrust. It drops bombs in salvos from a 46-bomb bay. Fighter-style MFDs run on every monitor, and commands are typed on the terminal.
